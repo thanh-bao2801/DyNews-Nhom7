@@ -1,0 +1,5 @@
+# Chặn chạy file PHP trong thư mục ảnh tải lên (Duy) – lỡ ai đổi tên shell.php thành ảnh cũng không chạy được
+<FilesMatch "\.(php|php\d|phtml|phar|pht)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes

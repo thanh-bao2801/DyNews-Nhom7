@@ -1,0 +1,36 @@
+# =========================================================
+# DyNews – .gitignore
+# =========================================================
+
+# 1. File cấu hình chứa khóa bí mật / API Key (KHÔNG commit lên GitHub!)
+DyNews/config/config_ai.php
+config_ai.php
+.env
+.env.*
+!.env.example
+
+# 2. File tạm của hệ điều hành & IDE
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 3. File tạm của Microsoft Office & logs
+~$*.xlsx
+~$*.docx
+~$*.pptx
+*.log
+error_log
+php_errors.log
+
+# 4. File nén cục bộ, video nặng & phụ thuộc nếu bổ sung sau này
+demone.mp4
+*.mp4
+*.rar
+*.zip
+*.7z
+vendor/
+node_modules/
